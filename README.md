@@ -1,6 +1,6 @@
-# Практическая работа "Закрывающий тег"
-Ссылка на проект - https://github.com/lizagolikovaa/zakrivayuschiy-teg-f 
+# Practical Work "Closing Tag"
+Project link - https://github.com/lizagolikovaa/zakrivayuschiy-teg-f 
 
-Ссылка на сайт - https://lizagolikovaa.github.io/zakrivayuschiy-teg-f/
+Website linnk - https://lizaluckado.github.io/zakrivayuschiy-teg-f/
 
-В проектной работе применяется адаптивная верстка и красотища в виде анимаций! 
+The project work uses adaptive layout and beautiful animations!
